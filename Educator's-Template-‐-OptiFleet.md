@@ -16,7 +16,7 @@ By the end of this project, you’ll be able to:
 - Build a routing solution that updates based on passenger volume and traffic data.
 - Apply Kruskal’s algorithm within the context of real-time transportation management.
 
-You’ll be deploying the project on the **Nimbus platform** using a mix of algorithmic tools and real-time data processing techniques.
+You’ll be deploying the project on the **Nimbus platform by selecting python/jupyter notebook** using a mix of algorithmic tools and real-time data processing techniques.
 
 ---
 
