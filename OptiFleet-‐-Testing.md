@@ -22,7 +22,7 @@ Optimal Routes (based on current demand):
 Route from 0 to 1 with demand: 10
 ```
 
-![output](https://github.com/This-is-maahi/optifleet/blob/main/snapshot.png)
+![output](https://github.com/This-is-maahi/optifleet/blob/main/Images/Test%20case%201.png)
 
 ---
 
@@ -42,6 +42,9 @@ Enter the number of routes (edges) between locations: 0
 Optimal Routes (based on current demand):
 (No routes available)
 ```
+
+![output](https://github.com/This-is-maahi/optifleet/blob/main/Images/Test%20case%202.png)
+
 
 ---
 
@@ -89,6 +92,8 @@ Route from 0 to 2 with demand: 10
 Route from 0 to 3 with demand: 10
 ```
 
+![output](https://github.com/This-is-maahi/optifleet/blob/main/Images/Test%20case%203.png)
+
 ---
 
 ### **Test Case 4: Disconnected Graph**
@@ -116,6 +121,9 @@ Route 2 - Passenger Volume (demand): 10
 Optimal Routes (based on current demand):
 (Graph is disconnected, no complete MST)
 ```
+
+![output](https://github.com/This-is-maahi/optifleet/blob/main/Images/Test%20case%204.png)
+
 
 ---
 
@@ -167,6 +175,7 @@ Route from 0 to 1 with demand: 10
 Route from 1 to 3 with demand: 12
 Route from 3 to 4 with demand: 25
 ```
+![output](https://github.com/This-is-maahi/optifleet/blob/main/Images/Test%20case%205.png)
 
 ---
 
@@ -200,5 +209,6 @@ Optimal Routes (based on current demand):
 Route from 0 to 1 with demand: 0
 Route from 1 to 2 with demand: 5
 ```
+![output](https://github.com/This-is-maahi/optifleet/blob/main/Images/Test%20case%206.png)
 
 ---
