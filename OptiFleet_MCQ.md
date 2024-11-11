@@ -1,7 +1,7 @@
 
 ---
 
-### **MCQ 1: **
+### **MCQ 1:**
 
 What is the primary goal of the **OptiFleet** system in optimizing fleet management?
 
@@ -14,7 +14,7 @@ D) To only manage static, pre-defined routes for a fleet
 
 ---
 
-### **MCQ 2: **
+### **MCQ 2:**
 
 Which algorithm is at the core of the **OptiFleet** system for optimizing the routes of vehicles?
 
