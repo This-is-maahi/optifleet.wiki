@@ -22,6 +22,8 @@ Optimal Routes (based on current demand):
 Route from 0 to 1 with demand: 10
 ```
 
+![output](https://github.com/This-is-maahi/optifleet/blob/main/snapshot.png)
+
 ---
 
 ### **Test Case 2: Single Node with No Routes**
