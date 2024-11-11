@@ -105,9 +105,10 @@ In this final chapter, we summarize the project’s findings and suggest areas f
 ## **Chapter 7: Bibliography and References**
 
 - **References: 
-Kruskal’s Algorithm Overview
-Real-Time Fleet Management with APIs
-Dynamic VRP and Optimization
-Predictive Analytics in Fleet Management**  
+- [Kruskal’s Algorithm Overview](https://en.wikipedia.org/wiki/Kruskal%27s_algorithm)  
+- [Real-Time Fleet Management with APIs](https://www.oreilly.com/library/view/real-time-web-analytics/9781449342411/ch01.html)  
+- [Dynamic VRP and Optimization](https://link.springer.com/article/10.1007/s10115-017-1074-1)  
+- [Predictive Analytics in Fleet Management](https://www.fleetmanagementweekly.com/predictive-analytics/)  
+**  
 
 ---
